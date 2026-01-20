@@ -6,5 +6,5 @@ Le famose pennette alla carbonara.
 
 *oenne
 *uova
-*pancetta
+*guanciale
 *pepe nero
